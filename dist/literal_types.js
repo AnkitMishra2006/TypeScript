@@ -1,6 +1,4 @@
-"use strict";
 // literal types
-Object.defineProperty(exports, "__esModule", { value: true });
 let order = "pending";
 let answer;
 answer = "no";
@@ -34,3 +32,4 @@ const btn = {
     size: "medium",
     color: "green",
 };
+export {};

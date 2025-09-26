@@ -1,9 +1,7 @@
-"use strict";
 /* generics
  Generics are a way to create components (functions, classes or interfaces)
  that work with different types without losing type safety
 */
-Object.defineProperty(exports, "__esModule", { value: true });
 // generic function
 function genericIdentity(arg) {
     return arg;
@@ -24,7 +22,6 @@ console.log(getLength([1, 2, 3]));
 // console.log(getLength(123));
 // generic classes
 class Box {
-    contents;
     constructor(value) {
         this.contents = value;
     }
@@ -37,7 +34,9 @@ console.log(numberBox.getContents());
 const stringBox = new Box('Hello');
 console.log(stringBox.getContents());
 class Stack {
-    items = [];
+    constructor() {
+        this.items = [];
+    }
     push(item) {
         this.items.push(item);
     }
@@ -60,3 +59,4 @@ stringStack.push('There');
 console.log(stringStack.getStack());
 console.log(stringStack.pop());
 console.log(stringStack.getStack());
+export {};

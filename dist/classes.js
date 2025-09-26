@@ -1,8 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 class Person {
-    name;
-    age;
     constructor(name, age) {
         this.name = name;
         this.age = age;
@@ -22,9 +18,6 @@ private: Accessible only within the class.
 protected: Accessible within the class and its subclasses.
 */
 class Car1 {
-    make;
-    model;
-    year;
     constructor(make, model, year) {
         this.make = make;
         this.model = model;
@@ -39,7 +32,6 @@ console.log(newCar.getModel());
 // console.log(newCar.model);
 // inheritance
 class Animal {
-    name;
     constructor(name) {
         this.name = name;
     }
@@ -61,8 +53,6 @@ class Shape {
     }
 }
 class Rectangle extends Shape {
-    width;
-    height;
     constructor(width, height) {
         super();
         this.width = width;
@@ -76,8 +66,6 @@ const rect = new Rectangle(5, 10);
 rect.printArea();
 // setters & getters
 class Circle {
-    _radius;
-    strlength;
     constructor(radius) {
         this._radius = radius;
     }
@@ -99,3 +87,4 @@ console.log(circle.radius);
 // console.log(circle.radius);
 circle.strlength = 2;
 console.log(circle.strlength); // Non-null assertion
+export {};

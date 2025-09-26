@@ -1,9 +1,7 @@
-"use strict";
 // type guards
 // typeof
 // instanceof
 // custom type guard fn
-Object.defineProperty(exports, "__esModule", { value: true });
 function printID(id) {
     if (typeof id === "string") {
         console.log(`id is a string: ${id}`);
@@ -53,3 +51,4 @@ function checkType(value) {
     }
 }
 checkType(10);
+export {};

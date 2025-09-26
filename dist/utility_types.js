@@ -1,6 +1,4 @@
-"use strict";
 // utlity types
-Object.defineProperty(exports, "__esModule", { value: true });
 // partial
 const updateUser = (user) => {
     console.log(user);
@@ -58,11 +56,10 @@ function updateUserData(name, age) {
 const params = ['Diya', 20];
 // ContructorParameters
 class UserCData {
-    name;
-    age;
     constructor(name, age) {
         this.name = name;
         this.age = age;
     }
 }
 const userCParams = ['Diya', 20];
+export {};

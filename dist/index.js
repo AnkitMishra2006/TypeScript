@@ -1,7 +1,5 @@
-"use strict";
 // let a1: number = 1;
 // a1 = 10;
-Object.defineProperty(exports, "__esModule", { value: true });
 // function add1(a: number, b: number): number {
 //     return a + b; // type checking
 // }
@@ -10,7 +8,7 @@ Object.defineProperty(exports, "__esModule", { value: true });
 // a1 = y;
 // console.log(a1);
 // Basic types
-let num = 1234_564_5646;
+let num = 12345645646;
 let num1 = 12344354355464566456636666456345655436n;
 console.log("num: ", num);
 console.log("num1: ", num1);
@@ -179,3 +177,4 @@ let config = {
     secure: true,
     timeout: 5000,
 };
+export {};

@@ -1,6 +1,4 @@
-"use strict";
 // Regular functions
-Object.defineProperty(exports, "__esModule", { value: true });
 function addNumbers(a, b) {
     return a + b;
 }
@@ -49,3 +47,4 @@ function greet12(greeting, ...names) {
     });
 }
 greet12("Hello", "Nikhil", "Code with Technyks", "Everyone");
+export {};
